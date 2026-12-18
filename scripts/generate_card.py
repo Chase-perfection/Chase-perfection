@@ -4,7 +4,7 @@ Genere card-dark.svg et card-light.svg : une carte sobre avec tes chiffres
 GitHub (depots, contributions, PRs, etoiles) et la repartition des langages.
 
   - Dans GitHub Actions : GH_TOKEN fourni par le workflow. Utilise un PAT
-    (secret GH_PAT, scopes repo + read:user) sinon les depots prives sont
+    (secret PROFIL_PAT, scopes repo + read:user) sinon les depots prives sont
     invisibles et les chiffres sont faux.
   - En local, sans GH_TOKEN : donnees factices pour tester le rendu.
 
