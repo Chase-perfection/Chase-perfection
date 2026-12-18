@@ -1,12 +1,12 @@
-name: Generate snake
+name: Update profile
 
-# Genere l'animation "snake" qui devore ton graphe de contributions,
-# et la publie sur la branche `output` (raw referencee dans le README).
+# Genere la carte de stats et le snake, puis les publie sur la branche
+# `output` (ecrasee a chaque fois : aucun commit de bruit sur main).
 
 on:
   schedule:
-    - cron: "0 */12 * * *"     # toutes les 12 heures
-  workflow_dispatch:            # bouton "Run workflow" (declenchement manuel)
+    - cron: "0 6 * * *"        # tous les jours a 06:00 UTC
+  workflow_dispatch:
   push:
     branches: [main]
 
@@ -17,14 +17,28 @@ jobs:
   generate:
     runs-on: ubuntu-latest
     steps:
-      - name: Generer les SVG du snake
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      # Sans le secret GH_PAT (scopes repo + read:user), les depots prives
+      # sont invisibles et les chiffres sont faux.
+      - name: Generer la carte
+        env:
+          GH_TOKEN: ${{ secrets.GH_PAT || secrets.GITHUB_TOKEN }}
+          GH_LOGIN: ${{ github.repository_owner }}
+        run: python scripts/generate_card.py dist
+
+      - name: Generer le snake
         uses: Platane/snk@v3
         with:
           github_user_name: ${{ github.repository_owner }}
+          github_token: ${{ secrets.GH_PAT || secrets.GITHUB_TOKEN }}
           outputs: |
-            dist/snake.svg
+            dist/snake-light.svg
             dist/snake-dark.svg?palette=github-dark
-            dist/snake.gif?color_snake=#39d353&color_dots=#161b22,#0e4429,#006d32,#26a641,#39d353
 
       - name: Publier sur la branche output
         uses: crazy-max/ghaction-github-pages@v4

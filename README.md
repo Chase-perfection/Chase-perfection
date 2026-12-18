@@ -1,20 +1,25 @@
-<div align="center">
+### Salut, moi c'est Chase-perfection 👋
 
-`chase-perfection@github` · `~/profile`
+Je construis des outils desktop et web, surtout en JavaScript, TypeScript et PowerShell.
 
+<img src="https://skillicons.dev/icons?i=js,ts,html,css,powershell,cs,py&theme=dark" alt="JavaScript, TypeScript, HTML, CSS, PowerShell, C#, Python" height="40">
 
-<br><br>
+**En ce moment**
 
-<img src="./langs.svg" alt="top languages" width="720">
+- [**Aegis**](https://github.com/Chase-perfection/aegis-extensions) : catalogue d'extensions et de releases signées
+- [**Curator Companion**](https://github.com/Chase-perfection/curator-companion) : lecteur de sauvegardes Stellaris pour Windows
 
-<br><br>
-
-`$ ./snake --eat-contributions`
-
-<img src="https://raw.githubusercontent.com/Chase-perfection/Chase-perfection/output/snake-dark.svg" alt="snake eating contributions" width="820">
+<!-- Contact : ajoute ici ton email, LinkedIn ou site, ex. -->
+<!-- **Contact** · [LinkedIn](https://linkedin.com/in/…) · [email](mailto:…) -->
 
 <br>
 
-<sub>Mis a jour automatiquement chaque jour</sub>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Chase-perfection/Chase-perfection/output/card-dark.svg">
+  <img alt="Statistiques GitHub et langages" src="https://raw.githubusercontent.com/Chase-perfection/Chase-perfection/output/card-light.svg" width="100%">
+</picture>
 
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Chase-perfection/Chase-perfection/output/snake-dark.svg">
+  <img alt="Snake qui mange le graphe de contributions" src="https://raw.githubusercontent.com/Chase-perfection/Chase-perfection/output/snake-light.svg" width="100%">
+</picture>
