@@ -1,18 +1,21 @@
 ### Salut, moi c'est Chase-perfection 👋
 
-Je construis des outils desktop et web, surtout en JavaScript, TypeScript et PowerShell.
+Je construis des outils web et desktop : sécurité Windows, finances personnelles, compagnons de jeu et configuration d'agents IA.
 
-<img src="https://skillicons.dev/icons?i=js,ts,html,css,powershell,cs,py&theme=dark" alt="JavaScript, TypeScript, HTML, CSS, PowerShell, C#, Python" height="40">
+#### Projets
 
-**En ce moment**
+| Projet | Ce que ça fait |
+| :--- | :--- |
+| [**Aegis**](https://github.com/Chase-perfection/aegis-extensions) | Audite et supervise un Active Directory, puis aide à corriger ce que l'audit trouve. Auto-hébergé sur un serveur Windows. Le dépôt public contient les extensions et leur catalogue de releases signées. |
+| [**claude-code-setup**](https://github.com/Chase-perfection/claude-code-setup) | Configuration de départ pour Claude Code : protège les secrets, demande avant les commandes git risquées et aide à trier les vieilles consignes. Licence MIT. |
+| [**Curator Companion**](https://github.com/Chase-perfection/curator-companion) | Application Windows qui lit les sauvegardes Stellaris sans jamais les modifier, pour alimenter [Curator](https://stellaris-advisor.cheeta.trade). |
+| [**cheeta**](https://cheeta.trade) | Registre privé de comptes, placements et actifs : ordres, plus-values et cours à jour. |
 
-- [**Aegis**](https://github.com/Chase-perfection/aegis-extensions) : catalogue d'extensions et de releases signées
-- [**Curator Companion**](https://github.com/Chase-perfection/curator-companion) : lecteur de sauvegardes Stellaris pour Windows
+#### Outils
 
-<!-- Contact : ajoute ici ton email, LinkedIn ou site, ex. -->
-<!-- **Contact** · [LinkedIn](https://linkedin.com/in/…) · [email](mailto:…) -->
+<img src="https://skillicons.dev/icons?i=js,ts,py,cs,powershell,react,nextjs,nodejs,tailwind,postgres,supabase,cloudflare,docker,godot&theme=dark&perline=14" alt="JavaScript, TypeScript, Python, C#, PowerShell, React, Next.js, Node.js, Tailwind CSS, PostgreSQL, Supabase, Cloudflare, Docker, Godot">
 
-<br>
+#### Activité
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Chase-perfection/Chase-perfection/output/card-dark.svg">
